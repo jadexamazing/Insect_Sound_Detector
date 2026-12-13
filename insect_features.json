@@ -1,0 +1,1464 @@
+{
+  "schema_version": 1,
+  "created_by": "database_builder.py",
+  "method": "Mathematical DSP feature extraction; no machine learning or filtering.",
+  "categories": {
+    "Bee": {
+      "recording_count": 5,
+      "summary": {
+        "dominant_frequency_hz": {
+          "median": 215.33,
+          "minimum": 172.27,
+          "maximum": 3197.68
+        },
+        "spectral_centroid_hz": {
+          "median": 559.49,
+          "minimum": 355.88,
+          "maximum": 3226.71
+        },
+        "spectral_bandwidth_hz": {
+          "median": 654.23,
+          "minimum": 585.13,
+          "maximum": 1349.1
+        },
+        "spectral_rolloff_85_hz": {
+          "median": 855.47,
+          "minimum": 376.83,
+          "maximum": 3283.81
+        },
+        "spectral_flatness": {
+          "median": 0.0199,
+          "minimum": 0.0047,
+          "maximum": 0.0593
+        },
+        "band_energy_shares": {
+          "bee_200_1500_hz": {
+            "median": 0.502328,
+            "minimum": 0.00029,
+            "maximum": 0.967163
+          },
+          "cricket_3000_3500_hz": {
+            "median": 0.002156,
+            "minimum": 0.000488,
+            "maximum": 0.904021
+          },
+          "cricket_4000_5000_hz": {
+            "median": 0.001521,
+            "minimum": 0.001198,
+            "maximum": 0.010984
+          },
+          "mosquito_2000_3000_hz": {
+            "median": 0.004896,
+            "minimum": 0.002338,
+            "maximum": 0.037433
+          }
+        }
+      },
+      "recordings": [
+        {
+          "file_name": "bee0.wav",
+          "relative_path": "database/bee/bee0.wav",
+          "features": {
+            "duration_seconds": 26.726,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.05702669,
+            "peak_amplitude": 0.35592972,
+            "dominant_frequency_hz": 3197.68,
+            "spectral_centroid_hz": 3226.71,
+            "spectral_bandwidth_hz": 585.13,
+            "spectral_rolloff_85_hz": 3283.81,
+            "spectral_flatness": 0.00472,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.00029,
+              "mosquito_2000_3000_hz": 0.037433,
+              "cricket_3000_3500_hz": 0.904021,
+              "cricket_4000_5000_hz": 0.010984
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 3197.68,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 75.37,
+                "relative_power": 0.04618
+              },
+              {
+                "frequency_hz": 5006.47,
+                "relative_power": 0.02558
+              },
+              {
+                "frequency_hz": 5038.77,
+                "relative_power": 0.02312
+              },
+              {
+                "frequency_hz": 5060.3,
+                "relative_power": 0.02219
+              },
+              {
+                "frequency_hz": 5092.6,
+                "relative_power": 0.01984
+              },
+              {
+                "frequency_hz": 4952.64,
+                "relative_power": 0.01807
+              },
+              {
+                "frequency_hz": 5189.5,
+                "relative_power": 0.01707
+              },
+              {
+                "frequency_hz": 5275.63,
+                "relative_power": 0.01318
+              },
+              {
+                "frequency_hz": 5254.1,
+                "relative_power": 0.01271
+              }
+            ],
+            "cricket_candidate_pulse_events": 72,
+            "cricket_candidate_event_durations_seconds": [
+              0.11,
+              0.17,
+              0.1,
+              0.1,
+              0.1,
+              0.1,
+              0.16,
+              0.1,
+              0.17,
+              0.1,
+              0.1,
+              0.16,
+              0.1,
+              0.16,
+              0.1,
+              0.17,
+              0.17,
+              0.16,
+              0.17,
+              0.16,
+              0.17,
+              0.17,
+              0.16,
+              0.16,
+              0.17,
+              0.21,
+              0.1,
+              0.16,
+              0.1,
+              0.16,
+              0.1,
+              0.1,
+              0.16,
+              0.17,
+              0.17,
+              0.11,
+              0.11,
+              0.17,
+              0.1,
+              0.1,
+              0.1,
+              0.1,
+              0.16,
+              0.1,
+              0.17,
+              0.1,
+              0.1,
+              0.16,
+              0.1,
+              0.11,
+              0.1,
+              0.17,
+              0.1,
+              0.17,
+              0.17,
+              0.16,
+              0.17,
+              0.17,
+              0.16,
+              0.16,
+              0.17,
+              0.21,
+              0.1,
+              0.16,
+              0.1,
+              0.16,
+              0.1,
+              0.1,
+              0.16,
+              0.17,
+              0.17,
+              0.11
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "bee1.wav",
+          "relative_path": "database/bee/bee1.wav",
+          "features": {
+            "duration_seconds": 25.333,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.01427646,
+            "peak_amplitude": 0.09764838,
+            "dominant_frequency_hz": 183.03,
+            "spectral_centroid_hz": 549.7,
+            "spectral_bandwidth_hz": 1349.1,
+            "spectral_rolloff_85_hz": 387.6,
+            "spectral_flatness": 0.059325,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.502328,
+              "mosquito_2000_3000_hz": 0.004896,
+              "cricket_3000_3500_hz": 0.002156,
+              "cricket_4000_5000_hz": 0.001449
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 183.03,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 366.06,
+                "relative_power": 0.54044
+              },
+              {
+                "frequency_hz": 559.86,
+                "relative_power": 0.02969
+              },
+              {
+                "frequency_hz": 53.83,
+                "relative_power": 0.02146
+              },
+              {
+                "frequency_hz": 742.9,
+                "relative_power": 0.01196
+              },
+              {
+                "frequency_hz": 1098.19,
+                "relative_power": 0.0065
+              },
+              {
+                "frequency_hz": 936.69,
+                "relative_power": 0.00638
+              },
+              {
+                "frequency_hz": 904.39,
+                "relative_power": 0.00489
+              },
+              {
+                "frequency_hz": 279.93,
+                "relative_power": 0.00335
+              },
+              {
+                "frequency_hz": 86.13,
+                "relative_power": 0.00252
+              }
+            ],
+            "cricket_candidate_pulse_events": 23,
+            "cricket_candidate_event_durations_seconds": [
+              0.51,
+              0.19,
+              0.03,
+              0.14,
+              0.03,
+              0.03,
+              0.05,
+              0.03,
+              0.04,
+              0.05,
+              0.17,
+              0.03,
+              0.04,
+              0.17,
+              0.06,
+              0.5,
+              0.35,
+              0.03,
+              0.03,
+              0.03,
+              0.04,
+              0.05,
+              0.17
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "bee2.wav",
+          "relative_path": "database/bee/bee2.wav",
+          "features": {
+            "duration_seconds": 16.032,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.11772416,
+            "peak_amplitude": 0.63869749,
+            "dominant_frequency_hz": 215.33,
+            "spectral_centroid_hz": 559.49,
+            "spectral_bandwidth_hz": 634.57,
+            "spectral_rolloff_85_hz": 904.39,
+            "spectral_flatness": 0.023989,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.876249,
+              "mosquito_2000_3000_hz": 0.011948,
+              "cricket_3000_3500_hz": 0.003519,
+              "cricket_4000_5000_hz": 0.002169
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 215.33,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 366.06,
+                "relative_power": 0.51911
+              },
+              {
+                "frequency_hz": 462.96,
+                "relative_power": 0.45941
+              },
+              {
+                "frequency_hz": 430.66,
+                "relative_power": 0.45747
+              },
+              {
+                "frequency_hz": 312.23,
+                "relative_power": 0.17333
+              },
+              {
+                "frequency_hz": 549.1,
+                "relative_power": 0.16765
+              },
+              {
+                "frequency_hz": 915.16,
+                "relative_power": 0.06555
+              },
+              {
+                "frequency_hz": 764.43,
+                "relative_power": 0.06132
+              },
+              {
+                "frequency_hz": 721.36,
+                "relative_power": 0.06021
+              },
+              {
+                "frequency_hz": 624.46,
+                "relative_power": 0.05507
+              }
+            ],
+            "cricket_candidate_pulse_events": 11,
+            "cricket_candidate_event_durations_seconds": [
+              0.04,
+              0.03,
+              0.13,
+              0.13,
+              0.11,
+              0.03,
+              0.03,
+              0.04,
+              0.05,
+              0.04,
+              0.08
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "bee3.mp3",
+          "relative_path": "database/bee/bee3.mp3",
+          "features": {
+            "duration_seconds": 41.52,
+            "sample_rate_hz": 24000,
+            "rms_amplitude": 0.13906716,
+            "peak_amplitude": 0.72560346,
+            "dominant_frequency_hz": 474.61,
+            "spectral_centroid_hz": 653.0,
+            "spectral_bandwidth_hz": 878.56,
+            "spectral_rolloff_85_hz": 855.47,
+            "spectral_flatness": 0.018687,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.967163,
+              "mosquito_2000_3000_hz": 0.003672,
+              "cricket_3000_3500_hz": 0.001078,
+              "cricket_4000_5000_hz": 0.001198
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 474.61,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 234.38,
+                "relative_power": 0.45496
+              },
+              {
+                "frequency_hz": 697.27,
+                "relative_power": 0.15076
+              },
+              {
+                "frequency_hz": 292.97,
+                "relative_power": 0.05047
+              },
+              {
+                "frequency_hz": 949.22,
+                "relative_power": 0.04069
+              },
+              {
+                "frequency_hz": 328.12,
+                "relative_power": 0.04036
+              },
+              {
+                "frequency_hz": 908.2,
+                "relative_power": 0.0402
+              },
+              {
+                "frequency_hz": 931.64,
+                "relative_power": 0.0392
+              },
+              {
+                "frequency_hz": 1166.02,
+                "relative_power": 0.02761
+              },
+              {
+                "frequency_hz": 1177.73,
+                "relative_power": 0.02661
+              }
+            ],
+            "cricket_candidate_pulse_events": 8,
+            "cricket_candidate_event_durations_seconds": [
+              0.33,
+              0.04,
+              0.14,
+              0.1,
+              0.14,
+              0.03,
+              0.05,
+              0.15
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "bee4.wav",
+          "relative_path": "database/bee/bee4.wav",
+          "features": {
+            "duration_seconds": 22.082,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.17042555,
+            "peak_amplitude": 0.75642922,
+            "dominant_frequency_hz": 172.27,
+            "spectral_centroid_hz": 355.88,
+            "spectral_bandwidth_hz": 654.23,
+            "spectral_rolloff_85_hz": 376.83,
+            "spectral_flatness": 0.019854,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.478158,
+              "mosquito_2000_3000_hz": 0.002338,
+              "cricket_3000_3500_hz": 0.000488,
+              "cricket_4000_5000_hz": 0.001521
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 172.27,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 344.53,
+                "relative_power": 0.39088
+              },
+              {
+                "frequency_hz": 527.56,
+                "relative_power": 0.05527
+              },
+              {
+                "frequency_hz": 559.86,
+                "relative_power": 0.0264
+              },
+              {
+                "frequency_hz": 96.9,
+                "relative_power": 0.01677
+              },
+              {
+                "frequency_hz": 64.6,
+                "relative_power": 0.01332
+              },
+              {
+                "frequency_hz": 678.3,
+                "relative_power": 0.01135
+              },
+              {
+                "frequency_hz": 882.86,
+                "relative_power": 0.01096
+              },
+              {
+                "frequency_hz": 850.56,
+                "relative_power": 0.00925
+              },
+              {
+                "frequency_hz": 656.76,
+                "relative_power": 0.00908
+              }
+            ],
+            "cricket_candidate_pulse_events": 23,
+            "cricket_candidate_event_durations_seconds": [
+              0.03,
+              0.22,
+              0.04,
+              0.09,
+              0.05,
+              0.05,
+              0.22,
+              0.03,
+              0.04,
+              0.11,
+              0.06,
+              0.04,
+              0.05,
+              0.03,
+              0.03,
+              0.21,
+              0.04,
+              0.04,
+              0.08,
+              0.06,
+              0.03,
+              0.05,
+              0.03
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        }
+      ]
+    },
+    "Cricket": {
+      "recording_count": 5,
+      "summary": {
+        "dominant_frequency_hz": {
+          "median": 3994.41,
+          "minimum": 96.9,
+          "maximum": 4554.27
+        },
+        "spectral_centroid_hz": {
+          "median": 4475.13,
+          "minimum": 281.27,
+          "maximum": 4850.02
+        },
+        "spectral_bandwidth_hz": {
+          "median": 786.82,
+          "minimum": 683.79,
+          "maximum": 1521.46
+        },
+        "spectral_rolloff_85_hz": {
+          "median": 4575.81,
+          "minimum": 107.67,
+          "maximum": 6955.22
+        },
+        "spectral_flatness": {
+          "median": 0.0073,
+          "minimum": 0.0034,
+          "maximum": 0.0323
+        },
+        "band_energy_shares": {
+          "bee_200_1500_hz": {
+            "median": 0.001076,
+            "minimum": 0.000134,
+            "maximum": 0.015147
+          },
+          "cricket_3000_3500_hz": {
+            "median": 0.000261,
+            "minimum": 7.4e-05,
+            "maximum": 0.049249
+          },
+          "cricket_4000_5000_hz": {
+            "median": 0.387824,
+            "minimum": 0.000349,
+            "maximum": 0.965205
+          },
+          "mosquito_2000_3000_hz": {
+            "median": 0.000228,
+            "minimum": 5.9e-05,
+            "maximum": 0.901961
+          }
+        }
+      },
+      "recordings": [
+        {
+          "file_name": "cri0.wav",
+          "relative_path": "database/cricket/cri0.wav",
+          "features": {
+            "duration_seconds": 9.612,
+            "sample_rate_hz": 32000,
+            "rms_amplitude": 0.0264369,
+            "peak_amplitude": 0.18077913,
+            "dominant_frequency_hz": 2359.38,
+            "spectral_centroid_hz": 2169.82,
+            "spectral_bandwidth_hz": 683.79,
+            "spectral_rolloff_85_hz": 2398.44,
+            "spectral_flatness": 0.00367,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.003475,
+              "mosquito_2000_3000_hz": 0.901961,
+              "cricket_3000_3500_hz": 7.4e-05,
+              "cricket_4000_5000_hz": 0.005277
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 2359.38,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 2335.94,
+                "relative_power": 0.76397
+              },
+              {
+                "frequency_hz": 2382.81,
+                "relative_power": 0.71267
+              },
+              {
+                "frequency_hz": 2273.44,
+                "relative_power": 0.32005
+              },
+              {
+                "frequency_hz": 2296.88,
+                "relative_power": 0.30358
+              },
+              {
+                "frequency_hz": 109.38,
+                "relative_power": 0.28051
+              },
+              {
+                "frequency_hz": 62.5,
+                "relative_power": 0.18165
+              },
+              {
+                "frequency_hz": 2054.69,
+                "relative_power": 0.05147
+              },
+              {
+                "frequency_hz": 2085.94,
+                "relative_power": 0.04575
+              },
+              {
+                "frequency_hz": 2500.0,
+                "relative_power": 0.0231
+              }
+            ],
+            "cricket_candidate_pulse_events": 21,
+            "cricket_candidate_event_durations_seconds": [
+              0.09,
+              0.19,
+              0.14,
+              0.12,
+              0.2,
+              0.12,
+              0.12,
+              0.19,
+              0.12,
+              0.19,
+              0.12,
+              0.14,
+              0.2,
+              0.19,
+              0.12,
+              0.2,
+              0.11,
+              0.14,
+              0.19,
+              0.11,
+              0.18
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "cri1.wav",
+          "relative_path": "database/cricket/cri1.wav",
+          "features": {
+            "duration_seconds": 28.7,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.05315175,
+            "peak_amplitude": 0.26446514,
+            "dominant_frequency_hz": 96.9,
+            "spectral_centroid_hz": 281.27,
+            "spectral_bandwidth_hz": 786.82,
+            "spectral_rolloff_85_hz": 107.67,
+            "spectral_flatness": 0.003385,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.015147,
+              "mosquito_2000_3000_hz": 0.002326,
+              "cricket_3000_3500_hz": 0.049249,
+              "cricket_4000_5000_hz": 0.000349
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 75.37,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 96.9,
+                "relative_power": 0.71458
+              },
+              {
+                "frequency_hz": 150.73,
+                "relative_power": 0.04222
+              },
+              {
+                "frequency_hz": 3240.75,
+                "relative_power": 0.00819
+              },
+              {
+                "frequency_hz": 3326.88,
+                "relative_power": 0.00761
+              },
+              {
+                "frequency_hz": 3262.28,
+                "relative_power": 0.00742
+              },
+              {
+                "frequency_hz": 3294.58,
+                "relative_power": 0.00699
+              },
+              {
+                "frequency_hz": 279.93,
+                "relative_power": 0.00365
+              },
+              {
+                "frequency_hz": 312.23,
+                "relative_power": 0.00338
+              },
+              {
+                "frequency_hz": 258.4,
+                "relative_power": 0.00254
+              }
+            ],
+            "cricket_candidate_pulse_events": 7,
+            "cricket_candidate_event_durations_seconds": [
+              0.11,
+              0.07,
+              0.03,
+              0.31,
+              0.03,
+              0.34,
+              0.11
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "cri2.wav",
+          "relative_path": "database/cricket/cri2.wav",
+          "features": {
+            "duration_seconds": 25.054,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.17449994,
+            "peak_amplitude": 0.99988912,
+            "dominant_frequency_hz": 4554.27,
+            "spectral_centroid_hz": 4513.19,
+            "spectral_bandwidth_hz": 714.12,
+            "spectral_rolloff_85_hz": 4575.81,
+            "spectral_flatness": 0.007316,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.001076,
+              "mosquito_2000_3000_hz": 0.000228,
+              "cricket_3000_3500_hz": 0.000128,
+              "cricket_4000_5000_hz": 0.965205
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 4554.27,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 4392.77,
+                "relative_power": 0.37358
+              },
+              {
+                "frequency_hz": 4349.71,
+                "relative_power": 0.32976
+              },
+              {
+                "frequency_hz": 8990.11,
+                "relative_power": 0.0072
+              },
+              {
+                "frequency_hz": 9054.71,
+                "relative_power": 0.00696
+              },
+              {
+                "frequency_hz": 8936.28,
+                "relative_power": 0.00604
+              },
+              {
+                "frequency_hz": 8710.18,
+                "relative_power": 0.00602
+              },
+              {
+                "frequency_hz": 8753.25,
+                "relative_power": 0.00557
+              },
+              {
+                "frequency_hz": 8591.75,
+                "relative_power": 0.00542
+              },
+              {
+                "frequency_hz": 8860.91,
+                "relative_power": 0.00507
+              }
+            ],
+            "cricket_candidate_pulse_events": 42,
+            "cricket_candidate_event_durations_seconds": [
+              0.13,
+              0.23,
+              0.23,
+              0.13,
+              0.22,
+              0.22,
+              0.22,
+              0.13,
+              0.03,
+              0.13,
+              0.23,
+              0.13,
+              0.31,
+              0.31,
+              0.03,
+              0.13,
+              0.13,
+              0.13,
+              0.21,
+              0.22,
+              0.12,
+              0.22,
+              0.13,
+              0.21,
+              0.32,
+              0.13,
+              0.22,
+              0.22,
+              0.21,
+              0.22,
+              0.23,
+              0.22,
+              0.22,
+              0.12,
+              0.03,
+              0.22,
+              0.21,
+              0.22,
+              0.03,
+              0.13,
+              0.23,
+              0.23
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "cri3.wav",
+          "relative_path": "database/cricket/cri3.wav",
+          "features": {
+            "duration_seconds": 24.311,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.04913126,
+            "peak_amplitude": 0.32009587,
+            "dominant_frequency_hz": 3994.41,
+            "spectral_centroid_hz": 4850.02,
+            "spectral_bandwidth_hz": 1521.46,
+            "spectral_rolloff_85_hz": 6955.22,
+            "spectral_flatness": 0.032334,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.000477,
+              "mosquito_2000_3000_hz": 0.000122,
+              "cricket_3000_3500_hz": 0.000415,
+              "cricket_4000_5000_hz": 0.387824
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 3994.41,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 4037.48,
+                "relative_power": 0.5709
+              },
+              {
+                "frequency_hz": 4080.54,
+                "relative_power": 0.23099
+              },
+              {
+                "frequency_hz": 7052.12,
+                "relative_power": 0.04931
+              },
+              {
+                "frequency_hz": 3875.98,
+                "relative_power": 0.03927
+              },
+              {
+                "frequency_hz": 6922.92,
+                "relative_power": 0.03887
+              },
+              {
+                "frequency_hz": 6976.76,
+                "relative_power": 0.03671
+              },
+              {
+                "frequency_hz": 7127.49,
+                "relative_power": 0.03611
+              },
+              {
+                "frequency_hz": 6890.62,
+                "relative_power": 0.03499
+              },
+              {
+                "frequency_hz": 4155.91,
+                "relative_power": 0.03231
+              }
+            ],
+            "cricket_candidate_pulse_events": 8,
+            "cricket_candidate_event_durations_seconds": [
+              0.04,
+              0.06,
+              0.06,
+              0.11,
+              0.14,
+              0.06,
+              0.06,
+              0.28
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "cri4.wav",
+          "relative_path": "database/cricket/cri4.wav",
+          "features": {
+            "duration_seconds": 22.245,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.07501019,
+            "peak_amplitude": 0.43887244,
+            "dominant_frequency_hz": 4026.71,
+            "spectral_centroid_hz": 4475.13,
+            "spectral_bandwidth_hz": 1222.13,
+            "spectral_rolloff_85_hz": 6373.83,
+            "spectral_flatness": 0.013983,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.000134,
+              "mosquito_2000_3000_hz": 5.9e-05,
+              "cricket_3000_3500_hz": 0.000261,
+              "cricket_4000_5000_hz": 0.503933
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 4026.71,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 3994.41,
+                "relative_power": 0.67611
+              },
+              {
+                "frequency_hz": 7052.12,
+                "relative_power": 0.03016
+              },
+              {
+                "frequency_hz": 4145.14,
+                "relative_power": 0.02885
+              },
+              {
+                "frequency_hz": 3875.98,
+                "relative_power": 0.02807
+              },
+              {
+                "frequency_hz": 6621.46,
+                "relative_power": 0.02566
+              },
+              {
+                "frequency_hz": 6686.06,
+                "relative_power": 0.02545
+              },
+              {
+                "frequency_hz": 6933.69,
+                "relative_power": 0.02488
+              },
+              {
+                "frequency_hz": 6804.49,
+                "relative_power": 0.02377
+              },
+              {
+                "frequency_hz": 6761.43,
+                "relative_power": 0.02315
+              }
+            ],
+            "cricket_candidate_pulse_events": 1,
+            "cricket_candidate_event_durations_seconds": [
+              0.08
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        }
+      ]
+    },
+    "Mosquito": {
+      "recording_count": 5,
+      "summary": {
+        "dominant_frequency_hz": {
+          "median": 441.43,
+          "minimum": 355.3,
+          "maximum": 1324.29
+        },
+        "spectral_centroid_hz": {
+          "median": 1551.33,
+          "minimum": 602.31,
+          "maximum": 3468.72
+        },
+        "spectral_bandwidth_hz": {
+          "median": 899.19,
+          "minimum": 697.67,
+          "maximum": 2490.96
+        },
+        "spectral_rolloff_85_hz": {
+          "median": 2228.69,
+          "minimum": 764.43,
+          "maximum": 6040.06
+        },
+        "spectral_flatness": {
+          "median": 0.0164,
+          "minimum": 0.0046,
+          "maximum": 0.2338
+        },
+        "band_energy_shares": {
+          "bee_200_1500_hz": {
+            "median": 0.481112,
+            "minimum": 0.224619,
+            "maximum": 0.924646
+          },
+          "cricket_3000_3500_hz": {
+            "median": 0.006498,
+            "minimum": 0.000865,
+            "maximum": 0.162873
+          },
+          "cricket_4000_5000_hz": {
+            "median": 0.007264,
+            "minimum": 0.001305,
+            "maximum": 0.122055
+          },
+          "mosquito_2000_3000_hz": {
+            "median": 0.140734,
+            "minimum": 0.011492,
+            "maximum": 0.237448
+          }
+        }
+      },
+      "recordings": [
+        {
+          "file_name": "mos0.wav",
+          "relative_path": "database/mosquito/mos0.wav",
+          "features": {
+            "duration_seconds": 24.822,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.00899522,
+            "peak_amplitude": 0.05755965,
+            "dominant_frequency_hz": 376.83,
+            "spectral_centroid_hz": 602.31,
+            "spectral_bandwidth_hz": 697.67,
+            "spectral_rolloff_85_hz": 764.43,
+            "spectral_flatness": 0.016434,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.755561,
+              "mosquito_2000_3000_hz": 0.011492,
+              "cricket_3000_3500_hz": 0.000865,
+              "cricket_4000_5000_hz": 0.001305
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 376.83,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 742.9,
+                "relative_power": 0.68049
+              },
+              {
+                "frequency_hz": 1507.32,
+                "relative_power": 0.01876
+              },
+              {
+                "frequency_hz": 1851.86,
+                "relative_power": 0.0169
+              },
+              {
+                "frequency_hz": 1905.69,
+                "relative_power": 0.01181
+              },
+              {
+                "frequency_hz": 1119.73,
+                "relative_power": 0.009
+              },
+              {
+                "frequency_hz": 2670.12,
+                "relative_power": 0.00354
+              },
+              {
+                "frequency_hz": 2627.05,
+                "relative_power": 0.00306
+              },
+              {
+                "frequency_hz": 2260.99,
+                "relative_power": 0.00262
+              },
+              {
+                "frequency_hz": 2702.42,
+                "relative_power": 0.00261
+              }
+            ],
+            "cricket_candidate_pulse_events": 19,
+            "cricket_candidate_event_durations_seconds": [
+              0.12,
+              0.03,
+              0.04,
+              0.06,
+              0.12,
+              0.03,
+              0.03,
+              0.43,
+              0.2,
+              0.03,
+              0.19,
+              0.15,
+              0.1,
+              0.07,
+              0.03,
+              0.13,
+              0.13,
+              0.12,
+              0.19
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "mos1.wav",
+          "relative_path": "database/mosquito/mos1.wav",
+          "features": {
+            "duration_seconds": 25.217,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.25676157,
+            "peak_amplitude": 1.00014677,
+            "dominant_frequency_hz": 441.43,
+            "spectral_centroid_hz": 1551.33,
+            "spectral_bandwidth_hz": 899.19,
+            "spectral_rolloff_85_hz": 2228.69,
+            "spectral_flatness": 0.010222,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.481112,
+              "mosquito_2000_3000_hz": 0.237448,
+              "cricket_3000_3500_hz": 0.0267,
+              "cricket_4000_5000_hz": 0.007264
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 441.43,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 1765.72,
+                "relative_power": 0.44003
+              },
+              {
+                "frequency_hz": 1324.29,
+                "relative_power": 0.33006
+              },
+              {
+                "frequency_hz": 882.86,
+                "relative_power": 0.32068
+              },
+              {
+                "frequency_hz": 2185.62,
+                "relative_power": 0.26922
+              },
+              {
+                "frequency_hz": 2250.22,
+                "relative_power": 0.097
+              },
+              {
+                "frequency_hz": 2616.28,
+                "relative_power": 0.0664
+              },
+              {
+                "frequency_hz": 2648.58,
+                "relative_power": 0.06102
+              },
+              {
+                "frequency_hz": 3100.78,
+                "relative_power": 0.02375
+              },
+              {
+                "frequency_hz": 3057.71,
+                "relative_power": 0.01972
+              }
+            ],
+            "cricket_candidate_pulse_events": 24,
+            "cricket_candidate_event_durations_seconds": [
+              0.23,
+              0.05,
+              0.16,
+              0.21,
+              0.05,
+              0.03,
+              0.2,
+              0.57,
+              0.17,
+              0.11,
+              0.23,
+              0.12,
+              0.24,
+              0.04,
+              0.15,
+              0.23,
+              0.06,
+              0.03,
+              0.2,
+              0.57,
+              0.03,
+              0.17,
+              0.11,
+              0.23
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "mos2.wav",
+          "relative_path": "database/mosquito/mos2.wav",
+          "features": {
+            "duration_seconds": 23.15,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.18257279,
+            "peak_amplitude": 0.88118662,
+            "dominant_frequency_hz": 1324.29,
+            "spectral_centroid_hz": 3468.72,
+            "spectral_bandwidth_hz": 2119.14,
+            "spectral_rolloff_85_hz": 5900.1,
+            "spectral_flatness": 0.233754,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.224619,
+              "mosquito_2000_3000_hz": 0.140734,
+              "cricket_3000_3500_hz": 0.162873,
+              "cricket_4000_5000_hz": 0.122055
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 1324.29,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 882.86,
+                "relative_power": 0.83501
+              },
+              {
+                "frequency_hz": 441.43,
+                "relative_power": 0.81063
+              },
+              {
+                "frequency_hz": 3133.08,
+                "relative_power": 0.64997
+              },
+              {
+                "frequency_hz": 1270.46,
+                "relative_power": 0.59465
+              },
+              {
+                "frequency_hz": 2207.15,
+                "relative_power": 0.57869
+              },
+              {
+                "frequency_hz": 3165.38,
+                "relative_power": 0.5749
+              },
+              {
+                "frequency_hz": 2228.69,
+                "relative_power": 0.54408
+              },
+              {
+                "frequency_hz": 2174.85,
+                "relative_power": 0.42191
+              },
+              {
+                "frequency_hz": 3090.01,
+                "relative_power": 0.41865
+              }
+            ],
+            "cricket_candidate_pulse_events": 0,
+            "cricket_candidate_event_durations_seconds": [],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "mos3.wav",
+          "relative_path": "database/mosquito/mos3.wav",
+          "features": {
+            "duration_seconds": 25.194,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.04736723,
+            "peak_amplitude": 0.35394175,
+            "dominant_frequency_hz": 355.3,
+            "spectral_centroid_hz": 686.02,
+            "spectral_bandwidth_hz": 743.52,
+            "spectral_rolloff_85_hz": 1055.13,
+            "spectral_flatness": 0.004603,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.924646,
+              "mosquito_2000_3000_hz": 0.031661,
+              "cricket_3000_3500_hz": 0.006498,
+              "cricket_4000_5000_hz": 0.004154
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 355.3,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 699.83,
+                "relative_power": 0.19524
+              },
+              {
+                "frequency_hz": 1044.36,
+                "relative_power": 0.05963
+              },
+              {
+                "frequency_hz": 1399.66,
+                "relative_power": 0.02678
+              },
+              {
+                "frequency_hz": 1744.19,
+                "relative_power": 0.01274
+              },
+              {
+                "frequency_hz": 2099.49,
+                "relative_power": 0.00653
+              },
+              {
+                "frequency_hz": 2444.02,
+                "relative_power": 0.00374
+              },
+              {
+                "frequency_hz": 2497.85,
+                "relative_power": 0.00257
+              },
+              {
+                "frequency_hz": 2799.32,
+                "relative_power": 0.00241
+              },
+              {
+                "frequency_hz": 2853.15,
+                "relative_power": 0.00158
+              }
+            ],
+            "cricket_candidate_pulse_events": 33,
+            "cricket_candidate_event_durations_seconds": [
+              0.16,
+              0.25,
+              0.21,
+              0.05,
+              0.29,
+              0.19,
+              0.07,
+              0.26,
+              0.07,
+              0.07,
+              0.16,
+              0.08,
+              0.06,
+              0.08,
+              0.32,
+              0.03,
+              0.03,
+              0.05,
+              0.46,
+              0.04,
+              0.15,
+              0.15,
+              0.21,
+              0.06,
+              0.07,
+              0.4,
+              0.09,
+              0.2,
+              0.11,
+              0.21,
+              0.05,
+              0.03,
+              0.19
+            ],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        },
+        {
+          "file_name": "mos4.wav",
+          "relative_path": "database/mosquito/mos4.wav",
+          "features": {
+            "duration_seconds": 25.426,
+            "sample_rate_hz": 44100,
+            "rms_amplitude": 0.1084664,
+            "peak_amplitude": 0.54536342,
+            "dominant_frequency_hz": 710.6,
+            "spectral_centroid_hz": 2885.27,
+            "spectral_bandwidth_hz": 2490.96,
+            "spectral_rolloff_85_hz": 6040.06,
+            "spectral_flatness": 0.021703,
+            "band_energy_shares": {
+              "bee_200_1500_hz": 0.480081,
+              "mosquito_2000_3000_hz": 0.158996,
+              "cricket_3000_3500_hz": 0.005448,
+              "cricket_4000_5000_hz": 0.034147
+            },
+            "strongest_spectral_peaks": [
+              {
+                "frequency_hz": 710.6,
+                "relative_power": 1.0
+              },
+              {
+                "frequency_hz": 2831.62,
+                "relative_power": 0.09231
+              },
+              {
+                "frequency_hz": 5663.23,
+                "relative_power": 0.08605
+              },
+              {
+                "frequency_hz": 2121.02,
+                "relative_power": 0.06379
+              },
+              {
+                "frequency_hz": 5598.63,
+                "relative_power": 0.043
+              },
+              {
+                "frequency_hz": 6384.59,
+                "relative_power": 0.03578
+              },
+              {
+                "frequency_hz": 6223.1,
+                "relative_power": 0.02535
+              },
+              {
+                "frequency_hz": 6298.46,
+                "relative_power": 0.01985
+              },
+              {
+                "frequency_hz": 3542.21,
+                "relative_power": 0.01876
+              },
+              {
+                "frequency_hz": 7095.19,
+                "relative_power": 0.01561
+              }
+            ],
+            "cricket_candidate_pulse_events": 0,
+            "cricket_candidate_event_durations_seconds": [],
+            "measurement_note": "Features measured from the original recording. Candidate pulse events are not validated cricket chirp counts."
+          }
+        }
+      ]
+    }
+  }
+}
